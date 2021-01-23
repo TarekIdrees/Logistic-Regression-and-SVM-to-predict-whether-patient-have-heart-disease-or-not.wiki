@@ -9,4 +9,4 @@
      *  Divide the data into patient and healthy.
      *  Plot the data.
      *  Draw error graph between iteration and cost.  
-* ## Heart_dataset_description : contain the description of fields in heart dataset:
+* ## Heart_dataset_description : contain the description of fields in heart dataset .
